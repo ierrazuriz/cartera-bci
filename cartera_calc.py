@@ -1,6 +1,6 @@
 """
 Lógica de cálculo de cartera — generado automáticamente desde cartola BCI.
-Posiciones base: cartola 24/11/2026.
+Posiciones base: cartola 25/11/2026.
 NO editar manualmente — se sobreescribe con cada sync.
 """
 from datetime import date
@@ -9,24 +9,23 @@ from datetime import date
 # (nemotécnico, nombre, cant_activo, cant_pasivo, precio_cartola)
 EL_ACCIONES = [
     ("ABC", "Abc S.A.", 23_210_430, 0, 7.95),
-    ("AGUAS-A", "Aguas Andinas S.A.", 1_819_069, 0, 319.0),
-    ("CENCOMALLS", "Cencosud Shopping S.A.", 175_000, 0, 2150.0),
-    ("CENCOSUD", "Cencosud S.A.", 336_229, 0, 1685.0),
-    ("CHILE", "Banco De Chile", 7_009_086, 0, 188.35),
-    ("CMPC", "Empresas Cmpc S.A.", 150_000, 0, 941.5),
-    ("COPEC", "Empresas Copec S.A.", 15_136, 0, 6345.0),
+    ("AGUAS-A", "Aguas Andinas S.A.", 1_519_069, 0, 316.0),
+    ("CENCOMALLS", "Cencosud Shopping S.A.", 101_126, 0, 2120.0),
+    ("CENCOSUD", "Cencosud S.A.", 336_229, 0, 1635.1),
+    ("CHILE", "Banco De Chile", 7_009_086, 0, 187.3),
+    ("CMPC", "Empresas Cmpc S.A.", 150_000, 0, 944.0),
+    ("COPEC", "Empresas Copec S.A.", 15_136, 0, 6400.0),
     ("SOCOVESA", "Socovesa S.A.", 10_734, 0, 154.2),
 ]
 
 # (nemotécnico, nombre, cantidad, precio_compra, precio_cartola)
 EL_CFI = [
-    ("CFIARRAA-E", "Cfiarraa-E", 4_132, 48151.1358, 50962.1792),
     ("CFITRIPT-E", "Cfitript-E", 1_471, 13280.7614, 14000.0),
 ]
 
 # (instrumento, cantidad, f_venta, monto_venta, f_compra, monto_compra)
 EL_SIM = [
-    ("CHILE", 2_588_257, date(2026,10,30), 486_333_490, date(2026,11,30), 488_745_746),
+    ("CHILE", 927_524, date(2026,10,30), 174_281_760, date(2026,11,30), 175_146_212),
     ("CHILE", 1_148_552, date(2026,11,4), 217_604_662, date(2026,12,4), 218_649_155),
     ("CHILE", 11_428, date(2026,11,12), 2_210_747, date(2026,12,11), 2_221_004),
     ("CHILE", 8_951, date(2026,11,16), 1_741_954, date(2026,12,16), 1_750_315),
@@ -39,37 +38,32 @@ EMF_CFI = [
 
 # (folio, tipo C/V, usd, tc_fwd, f_inicio, f_termino)
 EMF_FWD = [
-    (1870439, "C", 500_000, 971.29, date(2026,11,4), date(2026,11,25)),
-    (1870440, "C", 500_000, 971.19, date(2026,11,4), date(2026,11,25)),
     (1872189, "C", 500_000, 1000.1, date(2026,11,13), date(2026,12,11)),
     (1872190, "C", 500_000, 996.27, date(2026,11,13), date(2026,12,11)),
     (1872193, "C", 500_000, 997.4, date(2026,11,13), date(2026,12,11)),
-    (1870793, "V", 500_000, 967.47, date(2026,11,5), date(2026,11,25)),
-    (1870794, "V", 500_000, 967.67, date(2026,11,5), date(2026,11,25)),
     (1871476, "V", 500_000, 974.12, date(2026,11,10), date(2026,12,11)),
     (1871478, "V", 500_000, 978.92, date(2026,11,10), date(2026,12,11)),
     (1871480, "V", 500_000, 982.42, date(2026,11,10), date(2026,12,11)),
 ]
 
-# Cajas (saldo cartola 24/11/2026)
-CAJA_EL       = 313_301_496
-OPS_LIQUIDAR  = 0
-CAJA_EMF      = 125_558_444
+# Cajas (saldo cartola 25/11/2026)
+CAJA_EL       = 441_401
+OPS_LIQUIDAR  = 211_980_661
+CAJA_EMF      = 127_358_444
 
-# Precios base (cartola 24/11/2026)
+# Precios base (cartola 25/11/2026)
 PRECIOS_DEFAULT = {
-    "UF": 41398.57,
-    "USD": 1017.66,
-    "EUR": 1107.84,
+    "UF": 41405.45,
+    "USD": 1025.06,
+    "EUR": 1124.46,
     "ABC": 7.95,
-    "AGUAS-A": 319.0,
-    "CENCOMALLS": 2150.0,
-    "CENCOSUD": 1685.0,
-    "CFIARRAA-E": 50962.1792,
+    "AGUAS-A": 316.0,
+    "CENCOMALLS": 2120.0,
+    "CENCOSUD": 1635.1,
     "CFITRIPT-E": 14000.0,
-    "CHILE": 188.35,
-    "CMPC": 941.5,
-    "COPEC": 6345.0,
+    "CHILE": 187.3,
+    "CMPC": 944.0,
+    "COPEC": 6400.0,
     "SOCOVESA": 154.2,
 }
 
@@ -82,7 +76,6 @@ INSTRUMENTOS_META = {
     "CMPC": {"nombre": "Empresas Cmpc S.A.", "tipo": "accion", "fmt": ".4f"},
     "COPEC": {"nombre": "Empresas Copec S.A.", "tipo": "accion", "fmt": ".4f"},
     "SOCOVESA": {"nombre": "Socovesa S.A.", "tipo": "accion", "fmt": ".4f"},
-    "CFIARRAA-E": {"nombre": "Cfiarraa-E", "tipo": "cfi", "fmt": ".4f"},
     "CFITRIPT-E": {"nombre": "Cfitript-E", "tipo": "cfi", "fmt": ".4f"},
 }
 
