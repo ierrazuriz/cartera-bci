@@ -1,6 +1,6 @@
 """
 Lógica de cálculo de cartera — generado automáticamente desde cartola BCI.
-Posiciones base: cartola 25/11/2026.
+Posiciones base: cartola 26/11/2026.
 NO editar manualmente — se sobreescribe con cada sync.
 """
 from datetime import date
@@ -9,13 +9,12 @@ from datetime import date
 # (nemotécnico, nombre, cant_activo, cant_pasivo, precio_cartola)
 EL_ACCIONES = [
     ("ABC", "Abc S.A.", 23_210_430, 0, 7.95),
-    ("AGUAS-A", "Aguas Andinas S.A.", 1_519_069, 0, 316.0),
-    ("CENCOMALLS", "Cencosud Shopping S.A.", 101_126, 0, 2120.0),
-    ("CENCOSUD", "Cencosud S.A.", 336_229, 0, 1635.1),
-    ("CHILE", "Banco De Chile", 7_009_086, 0, 187.3),
-    ("CMPC", "Empresas Cmpc S.A.", 150_000, 0, 944.0),
-    ("COPEC", "Empresas Copec S.A.", 15_136, 0, 6400.0),
-    ("SOCOVESA", "Socovesa S.A.", 10_734, 0, 154.2),
+    ("AGUAS-A", "Aguas Andinas S.A.", 1_519_069, 0, 318.4),
+    ("CENCOMALLS", "Cencosud Shopping S.A.", 100_926, 0, 2144.9),
+    ("CENCOSUD", "Cencosud S.A.", 186_229, 0, 1610.0),
+    ("CHILE", "Banco De Chile", 7_009_086, 0, 189.21),
+    ("CMPC", "Empresas Cmpc S.A.", 147_045, 0, 936.5),
+    ("COPEC", "Empresas Copec S.A.", 8_912, 0, 6420.0),
 ]
 
 # (nemotécnico, nombre, cantidad, precio_compra, precio_cartola)
@@ -46,25 +45,24 @@ EMF_FWD = [
     (1871480, "V", 500_000, 982.42, date(2026,11,10), date(2026,12,11)),
 ]
 
-# Cajas (saldo cartola 25/11/2026)
-CAJA_EL       = 441_401
-OPS_LIQUIDAR  = 211_980_661
-CAJA_EMF      = 127_358_444
+# Cajas (saldo cartola 26/11/2026)
+CAJA_EL       = 212_422_062
+OPS_LIQUIDAR  = 549_088_803
+CAJA_EMF      = 123_688_444
 
-# Precios base (cartola 25/11/2026)
+# Precios base (cartola 26/11/2026)
 PRECIOS_DEFAULT = {
-    "UF": 41405.45,
-    "USD": 1025.06,
-    "EUR": 1124.46,
+    "UF": 41412.34,
+    "USD": 1044.08,
+    "EUR": 1146.84,
     "ABC": 7.95,
-    "AGUAS-A": 316.0,
-    "CENCOMALLS": 2120.0,
-    "CENCOSUD": 1635.1,
+    "AGUAS-A": 318.4,
+    "CENCOMALLS": 2144.9,
+    "CENCOSUD": 1610.0,
     "CFITRIPT-E": 14000.0,
-    "CHILE": 187.3,
-    "CMPC": 944.0,
-    "COPEC": 6400.0,
-    "SOCOVESA": 154.2,
+    "CHILE": 189.21,
+    "CMPC": 936.5,
+    "COPEC": 6420.0,
 }
 
 INSTRUMENTOS_META = {
@@ -75,7 +73,6 @@ INSTRUMENTOS_META = {
     "CHILE": {"nombre": "Banco De Chile", "tipo": "accion", "fmt": ".4f"},
     "CMPC": {"nombre": "Empresas Cmpc S.A.", "tipo": "accion", "fmt": ".4f"},
     "COPEC": {"nombre": "Empresas Copec S.A.", "tipo": "accion", "fmt": ".4f"},
-    "SOCOVESA": {"nombre": "Socovesa S.A.", "tipo": "accion", "fmt": ".4f"},
     "CFITRIPT-E": {"nombre": "Cfitript-E", "tipo": "cfi", "fmt": ".4f"},
 }
 
