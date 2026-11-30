@@ -1,6 +1,6 @@
 """
 Lógica de cálculo de cartera — generado automáticamente desde cartola BCI.
-Posiciones base: cartola 26/11/2026.
+Posiciones base: cartola 30/11/2026.
 NO editar manualmente — se sobreescribe con cada sync.
 """
 from datetime import date
@@ -8,13 +8,11 @@ from datetime import date
 # ── EL LTDA (76.677.950-6) ─────────────────────────────────────────────────────
 # (nemotécnico, nombre, cant_activo, cant_pasivo, precio_cartola)
 EL_ACCIONES = [
-    ("ABC", "Abc S.A.", 23_210_430, 0, 7.95),
-    ("AGUAS-A", "Aguas Andinas S.A.", 1_519_069, 0, 318.4),
-    ("CENCOMALLS", "Cencosud Shopping S.A.", 100_926, 0, 2144.9),
-    ("CENCOSUD", "Cencosud S.A.", 186_229, 0, 1610.0),
-    ("CHILE", "Banco De Chile", 7_009_086, 0, 189.21),
-    ("CMPC", "Empresas Cmpc S.A.", 147_045, 0, 936.5),
-    ("COPEC", "Empresas Copec S.A.", 8_912, 0, 6420.0),
+    ("ABC", "Abc S.A.", 23_210_430, 0, 7.993),
+    ("AGUAS-A", "Aguas Andinas S.A.", 1_019_069, 0, 325.5),
+    ("CENCOMALLS", "Cencosud Shopping S.A.", 78_533, 0, 2210.2),
+    ("CENCOSUD", "Cencosud S.A.", 186_229, 0, 1640.0),
+    ("CMPC", "Empresas Cmpc S.A.", 147_045, 0, 941.04),
 ]
 
 # (nemotécnico, nombre, cantidad, precio_compra, precio_cartola)
@@ -24,11 +22,6 @@ EL_CFI = [
 
 # (instrumento, cantidad, f_venta, monto_venta, f_compra, monto_compra)
 EL_SIM = [
-    ("CHILE", 927_524, date(2026,10,30), 174_281_760, date(2026,11,30), 175_146_212),
-    ("CHILE", 1_148_552, date(2026,11,4), 217_604_662, date(2026,12,4), 218_649_155),
-    ("CHILE", 11_428, date(2026,11,12), 2_210_747, date(2026,12,11), 2_221_004),
-    ("CHILE", 8_951, date(2026,11,16), 1_741_954, date(2026,12,16), 1_750_315),
-    ("CHILE", 8_850, date(2026,11,17), 1_700_174, date(2026,12,17), 1_708_334),
 ]
 
 # ── EMF SPA (77.209.686-0) ──────────────────────────────────────────────────────
@@ -40,29 +33,29 @@ EMF_FWD = [
     (1872189, "C", 500_000, 1000.1, date(2026,11,13), date(2026,12,11)),
     (1872190, "C", 500_000, 996.27, date(2026,11,13), date(2026,12,11)),
     (1872193, "C", 500_000, 997.4, date(2026,11,13), date(2026,12,11)),
+    (1874416, "C", 500_000, 1032.7, date(2026,11,27), date(2026,12,14)),
     (1871476, "V", 500_000, 974.12, date(2026,11,10), date(2026,12,11)),
     (1871478, "V", 500_000, 978.92, date(2026,11,10), date(2026,12,11)),
     (1871480, "V", 500_000, 982.42, date(2026,11,10), date(2026,12,11)),
+    (1874277, "V", 500_000, 1036.87, date(2026,11,26), date(2026,12,14)),
 ]
 
-# Cajas (saldo cartola 26/11/2026)
-CAJA_EL       = 212_422_062
-OPS_LIQUIDAR  = 549_088_803
+# Cajas (saldo cartola 30/11/2026)
+CAJA_EL       = 746_206_231
+OPS_LIQUIDAR  = 972_546_566
 CAJA_EMF      = 123_688_444
 
-# Precios base (cartola 26/11/2026)
+# Precios base (cartola 30/11/2026)
 PRECIOS_DEFAULT = {
-    "UF": 41412.34,
-    "USD": 1044.08,
-    "EUR": 1146.84,
-    "ABC": 7.95,
-    "AGUAS-A": 318.4,
-    "CENCOMALLS": 2144.9,
-    "CENCOSUD": 1610.0,
+    "UF": 41439.89,
+    "USD": 1033.62,
+    "EUR": 1130.63,
+    "ABC": 7.993,
+    "AGUAS-A": 325.5,
+    "CENCOMALLS": 2210.2,
+    "CENCOSUD": 1640.0,
     "CFITRIPT-E": 14000.0,
-    "CHILE": 189.21,
-    "CMPC": 936.5,
-    "COPEC": 6420.0,
+    "CMPC": 941.04,
 }
 
 INSTRUMENTOS_META = {
@@ -70,9 +63,7 @@ INSTRUMENTOS_META = {
     "AGUAS-A": {"nombre": "Aguas Andinas S.A.", "tipo": "accion", "fmt": ".4f"},
     "CENCOMALLS": {"nombre": "Cencosud Shopping S.A.", "tipo": "accion", "fmt": ".4f"},
     "CENCOSUD": {"nombre": "Cencosud S.A.", "tipo": "accion", "fmt": ".4f"},
-    "CHILE": {"nombre": "Banco De Chile", "tipo": "accion", "fmt": ".4f"},
     "CMPC": {"nombre": "Empresas Cmpc S.A.", "tipo": "accion", "fmt": ".4f"},
-    "COPEC": {"nombre": "Empresas Copec S.A.", "tipo": "accion", "fmt": ".4f"},
     "CFITRIPT-E": {"nombre": "Cfitript-E", "tipo": "cfi", "fmt": ".4f"},
 }
 
