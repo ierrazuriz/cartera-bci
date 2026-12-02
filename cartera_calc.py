@@ -1,6 +1,6 @@
 """
 Lógica de cálculo de cartera — generado automáticamente desde cartola BCI.
-Posiciones base: cartola 01/12/2026.
+Posiciones base: cartola 02/12/2026.
 NO editar manualmente — se sobreescribe con cada sync.
 """
 from datetime import date
@@ -8,13 +8,11 @@ from datetime import date
 # ── EL LTDA (76.677.950-6) ─────────────────────────────────────────────────────
 # (nemotécnico, nombre, cant_activo, cant_pasivo, precio_cartola)
 EL_ACCIONES = [
-    ("ABC", "Abc S.A.", 23_210_430, 0, 7.993),
-    ("AGUAS-A", "Aguas Andinas S.A.", 1_019_069, 0, 336.0),
-    ("BSANTANDER", "Banco Santander-Chile", 0, 0, 83.0),
-    ("CENCOMALLS", "Cencosud Shopping S.A.", 78_533, 0, 2140.0),
-    ("CENCOSUD", "Cencosud S.A.", 136_229, 0, 1729.0),
-    ("CHILE", "Banco De Chile", 0, 0, 198.96),
-    ("CMPC", "Empresas Cmpc S.A.", 147_045, 0, 947.01),
+    ("ABC", "Abc S.A.", 23_210_430, 0, 8.0),
+    ("AGUAS-A", "Aguas Andinas S.A.", 1_019_069, 0, 333.0),
+    ("CENCOMALLS", "Cencosud Shopping S.A.", 78_533, 0, 2160.0),
+    ("CENCOSUD", "Cencosud S.A.", 136_229, 0, 1748.6),
+    ("CMPC", "Empresas Cmpc S.A.", 969_128, 0, 955.0),
 ]
 
 # (nemotécnico, nombre, cantidad, precio_compra, precio_cartola)
@@ -43,33 +41,29 @@ EMF_FWD = [
     (1874277, "V", 500_000, 1036.87, date(2026,11,26), date(2026,12,14)),
 ]
 
-# Cajas (saldo cartola 01/12/2026)
-CAJA_EL       = 1_718_842_342
-OPS_LIQUIDAR  = 861_724_177
+# Cajas (saldo cartola 02/12/2026)
+CAJA_EL       = 1_783_889_972
+OPS_LIQUIDAR  = -446_978_570
 CAJA_EMF      = 123_688_444
 
-# Precios base (cartola 01/12/2026)
+# Precios base (cartola 02/12/2026)
 PRECIOS_DEFAULT = {
-    "UF": 41446.78,
-    "USD": 1034.97,
-    "EUR": 1125.21,
-    "ABC": 7.993,
-    "AGUAS-A": 336.0,
-    "BSANTANDER": 83.0,
-    "CENCOMALLS": 2140.0,
-    "CENCOSUD": 1729.0,
+    "UF": 41453.67,
+    "USD": 1031.93,
+    "EUR": 1120.57,
+    "ABC": 8.0,
+    "AGUAS-A": 333.0,
+    "CENCOMALLS": 2160.0,
+    "CENCOSUD": 1748.6,
     "CFITRIPT-E": 14000.0,
-    "CHILE": 198.96,
-    "CMPC": 947.01,
+    "CMPC": 955.0,
 }
 
 INSTRUMENTOS_META = {
     "ABC": {"nombre": "Abc S.A.", "tipo": "accion", "fmt": ".4f"},
     "AGUAS-A": {"nombre": "Aguas Andinas S.A.", "tipo": "accion", "fmt": ".4f"},
-    "BSANTANDER": {"nombre": "Banco Santander-Chile", "tipo": "accion", "fmt": ".4f"},
     "CENCOMALLS": {"nombre": "Cencosud Shopping S.A.", "tipo": "accion", "fmt": ".4f"},
     "CENCOSUD": {"nombre": "Cencosud S.A.", "tipo": "accion", "fmt": ".4f"},
-    "CHILE": {"nombre": "Banco De Chile", "tipo": "accion", "fmt": ".4f"},
     "CMPC": {"nombre": "Empresas Cmpc S.A.", "tipo": "accion", "fmt": ".4f"},
     "CFITRIPT-E": {"nombre": "Cfitript-E", "tipo": "cfi", "fmt": ".4f"},
 }
