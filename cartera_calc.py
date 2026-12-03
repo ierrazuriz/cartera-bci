@@ -1,6 +1,6 @@
 """
 Lógica de cálculo de cartera — generado automáticamente desde cartola BCI.
-Posiciones base: cartola 02/12/2026.
+Posiciones base: cartola 03/12/2026.
 NO editar manualmente — se sobreescribe con cada sync.
 """
 from datetime import date
@@ -9,10 +9,12 @@ from datetime import date
 # (nemotécnico, nombre, cant_activo, cant_pasivo, precio_cartola)
 EL_ACCIONES = [
     ("ABC", "Abc S.A.", 23_210_430, 0, 8.0),
-    ("AGUAS-A", "Aguas Andinas S.A.", 1_019_069, 0, 333.0),
-    ("CENCOMALLS", "Cencosud Shopping S.A.", 78_533, 0, 2160.0),
-    ("CENCOSUD", "Cencosud S.A.", 136_229, 0, 1748.6),
+    ("AGUAS-A", "Aguas Andinas S.A.", 819_069, 0, 333.15),
+    ("BSANTANDER", "Banco Santander-Chile", 3_000_000, 0, 79.2),
+    ("CENCOSUD", "Cencosud S.A.", 86_229, 0, 1707.6),
+    ("CHILE", "Banco De Chile", 1_015_816, 0, 191.49),
     ("CMPC", "Empresas Cmpc S.A.", 969_128, 0, 955.0),
+    ("SOCOVE-OSA", "Socovesa S.A.", 1_973, 0, 14.5),
 ]
 
 # (nemotécnico, nombre, cantidad, precio_compra, precio_cartola)
@@ -41,30 +43,34 @@ EMF_FWD = [
     (1874277, "V", 500_000, 1036.87, date(2026,11,26), date(2026,12,14)),
 ]
 
-# Cajas (saldo cartola 02/12/2026)
-CAJA_EL       = 1_783_889_972
-OPS_LIQUIDAR  = -446_978_570
+# Cajas (saldo cartola 03/12/2026)
+CAJA_EL       = 1_337_125_469
+OPS_LIQUIDAR  = 0
 CAJA_EMF      = 123_688_444
 
-# Precios base (cartola 02/12/2026)
+# Precios base (cartola 03/12/2026)
 PRECIOS_DEFAULT = {
-    "UF": 41453.67,
-    "USD": 1031.93,
-    "EUR": 1120.57,
+    "UF": 41460.56,
+    "USD": 1024.61,
+    "EUR": 1110.57,
     "ABC": 8.0,
-    "AGUAS-A": 333.0,
-    "CENCOMALLS": 2160.0,
-    "CENCOSUD": 1748.6,
+    "AGUAS-A": 333.15,
+    "BSANTANDER": 79.2,
+    "CENCOSUD": 1707.6,
     "CFITRIPT-E": 14000.0,
+    "CHILE": 191.49,
     "CMPC": 955.0,
+    "SOCOVE-OSA": 14.5,
 }
 
 INSTRUMENTOS_META = {
     "ABC": {"nombre": "Abc S.A.", "tipo": "accion", "fmt": ".4f"},
     "AGUAS-A": {"nombre": "Aguas Andinas S.A.", "tipo": "accion", "fmt": ".4f"},
-    "CENCOMALLS": {"nombre": "Cencosud Shopping S.A.", "tipo": "accion", "fmt": ".4f"},
+    "BSANTANDER": {"nombre": "Banco Santander-Chile", "tipo": "accion", "fmt": ".4f"},
     "CENCOSUD": {"nombre": "Cencosud S.A.", "tipo": "accion", "fmt": ".4f"},
+    "CHILE": {"nombre": "Banco De Chile", "tipo": "accion", "fmt": ".4f"},
     "CMPC": {"nombre": "Empresas Cmpc S.A.", "tipo": "accion", "fmt": ".4f"},
+    "SOCOVE-OSA": {"nombre": "Socovesa S.A.", "tipo": "accion", "fmt": ".4f"},
     "CFITRIPT-E": {"nombre": "Cfitript-E", "tipo": "cfi", "fmt": ".4f"},
 }
 
