@@ -1,6 +1,6 @@
 """
 Lógica de cálculo de cartera — generado automáticamente desde cartola BCI.
-Posiciones base: cartola 03/12/2026.
+Posiciones base: cartola 10/12/2026.
 NO editar manualmente — se sobreescribe con cada sync.
 """
 from datetime import date
@@ -8,13 +8,11 @@ from datetime import date
 # ── EL LTDA (76.677.950-6) ─────────────────────────────────────────────────────
 # (nemotécnico, nombre, cant_activo, cant_pasivo, precio_cartola)
 EL_ACCIONES = [
-    ("ABC", "Abc S.A.", 23_210_430, 0, 8.0),
-    ("AGUAS-A", "Aguas Andinas S.A.", 819_069, 0, 333.15),
-    ("BSANTANDER", "Banco Santander-Chile", 3_000_000, 0, 79.2),
-    ("CENCOSUD", "Cencosud S.A.", 86_229, 0, 1707.6),
-    ("CHILE", "Banco De Chile", 1_015_816, 0, 191.49),
-    ("CMPC", "Empresas Cmpc S.A.", 969_128, 0, 955.0),
-    ("SOCOVE-OSA", "Socovesa S.A.", 1_973, 0, 14.5),
+    ("ABC", "Abc S.A.", 23_210_430, 0, 7.5),
+    ("AGUAS-A", "Aguas Andinas S.A.", 819_069, 0, 323.0),
+    ("CENCOSUD", "Cencosud S.A.", 86_229, 0, 1740.0),
+    ("CMPC", "Empresas Cmpc S.A.", 969_128, 0, 934.75),
+    ("SOCOVE-OSA", "Socovesa S.A.", 1_973, 0, 14.8),
 ]
 
 # (nemotécnico, nombre, cantidad, precio_compra, precio_cartola)
@@ -37,38 +35,35 @@ EMF_FWD = [
     (1872193, "C", 500_000, 997.4, date(2026,11,13), date(2026,12,11)),
     (1874416, "C", 500_000, 1032.7, date(2026,11,27), date(2026,12,14)),
     (1874700, "C", 250_000, 1034.7, date(2026,11,30), date(2026,12,14)),
+    (1875648, "V", 250_000, 1035.92, date(2026,12,4), date(2026,12,14)),
     (1871476, "V", 500_000, 974.12, date(2026,11,10), date(2026,12,11)),
     (1871478, "V", 500_000, 978.92, date(2026,11,10), date(2026,12,11)),
     (1871480, "V", 500_000, 982.42, date(2026,11,10), date(2026,12,11)),
     (1874277, "V", 500_000, 1036.87, date(2026,11,26), date(2026,12,14)),
 ]
 
-# Cajas (saldo cartola 03/12/2026)
-CAJA_EL       = 1_337_125_469
-OPS_LIQUIDAR  = 0
+# Cajas (saldo cartola 10/12/2026)
+CAJA_EL       = 0
+OPS_LIQUIDAR  = 6_023_589
 CAJA_EMF      = 123_688_444
 
-# Precios base (cartola 03/12/2026)
+# Precios base (cartola 10/12/2026)
 PRECIOS_DEFAULT = {
-    "UF": 41460.56,
-    "USD": 1024.61,
-    "EUR": 1110.57,
-    "ABC": 8.0,
-    "AGUAS-A": 333.15,
-    "BSANTANDER": 79.2,
-    "CENCOSUD": 1707.6,
+    "UF": 41509.95,
+    "USD": 1024.18,
+    "EUR": 1113.6,
+    "ABC": 7.5,
+    "AGUAS-A": 323.0,
+    "CENCOSUD": 1740.0,
     "CFITRIPT-E": 14000.0,
-    "CHILE": 191.49,
-    "CMPC": 955.0,
-    "SOCOVE-OSA": 14.5,
+    "CMPC": 934.75,
+    "SOCOVE-OSA": 14.8,
 }
 
 INSTRUMENTOS_META = {
     "ABC": {"nombre": "Abc S.A.", "tipo": "accion", "fmt": ".4f"},
     "AGUAS-A": {"nombre": "Aguas Andinas S.A.", "tipo": "accion", "fmt": ".4f"},
-    "BSANTANDER": {"nombre": "Banco Santander-Chile", "tipo": "accion", "fmt": ".4f"},
     "CENCOSUD": {"nombre": "Cencosud S.A.", "tipo": "accion", "fmt": ".4f"},
-    "CHILE": {"nombre": "Banco De Chile", "tipo": "accion", "fmt": ".4f"},
     "CMPC": {"nombre": "Empresas Cmpc S.A.", "tipo": "accion", "fmt": ".4f"},
     "SOCOVE-OSA": {"nombre": "Socovesa S.A.", "tipo": "accion", "fmt": ".4f"},
     "CFITRIPT-E": {"nombre": "Cfitript-E", "tipo": "cfi", "fmt": ".4f"},
