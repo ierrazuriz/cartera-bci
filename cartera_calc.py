@@ -1,6 +1,6 @@
 """
 Lógica de cálculo de cartera — generado automáticamente desde cartola BCI.
-Posiciones base: cartola 11/12/2026.
+Posiciones base: cartola 15/12/2026.
 NO editar manualmente — se sobreescribe con cada sync.
 """
 from datetime import date
@@ -8,11 +8,11 @@ from datetime import date
 # ── EL LTDA (76.677.950-6) ─────────────────────────────────────────────────────
 # (nemotécnico, nombre, cant_activo, cant_pasivo, precio_cartola)
 EL_ACCIONES = [
-    ("ABC", "Abc S.A.", 23_210_430, 0, 7.5),
-    ("AGUAS-A", "Aguas Andinas S.A.", 819_069, 0, 317.0),
-    ("CENCOSUD", "Cencosud S.A.", 86_229, 0, 1715.5),
-    ("CMPC", "Empresas Cmpc S.A.", 969_128, 0, 931.5),
-    ("SOCOVE-OSA", "Socovesa S.A.", 1_973, 0, 14.8),
+    ("ABC", "Abc S.A.", 23_210_430, 0, 7.35),
+    ("AGUAS-A", "Aguas Andinas S.A.", 819_069, 0, 327.0),
+    ("CENCOSUD", "Cencosud S.A.", 86_229, 0, 1709.8),
+    ("CMPC", "Empresas Cmpc S.A.", 969_128, 0, 955.5),
+    ("SOCOVE-OSA", "Socovesa S.A.", 1_973, 0, 12.0),
 ]
 
 # (nemotécnico, nombre, cantidad, precio_compra, precio_cartola)
@@ -30,28 +30,24 @@ EMF_CFI = [
 
 # (folio, tipo C/V, usd, tc_fwd, f_inicio, f_termino)
 EMF_FWD = [
-    (1874416, "C", 500_000, 1032.7, date(2026,11,27), date(2026,12,14)),
-    (1874700, "C", 250_000, 1034.7, date(2026,11,30), date(2026,12,14)),
-    (1875648, "V", 250_000, 1035.92, date(2026,12,4), date(2026,12,14)),
-    (1874277, "V", 500_000, 1036.87, date(2026,11,26), date(2026,12,14)),
 ]
 
-# Cajas (saldo cartola 11/12/2026)
+# Cajas (saldo cartola 15/12/2026)
 CAJA_EL       = 0
-OPS_LIQUIDAR  = 6_023_589
-CAJA_EMF      = 123_688_444
+OPS_LIQUIDAR  = 147_381_709
+CAJA_EMF      = 96_923_444
 
-# Precios base (cartola 11/12/2026)
+# Precios base (cartola 15/12/2026)
 PRECIOS_DEFAULT = {
-    "UF": 41517.96,
-    "USD": 1029.09,
-    "EUR": 1110.85,
-    "ABC": 7.5,
-    "AGUAS-A": 317.0,
-    "CENCOSUD": 1715.5,
+    "UF": 41550.02,
+    "USD": 1030.7,
+    "EUR": 1107.33,
+    "ABC": 7.35,
+    "AGUAS-A": 327.0,
+    "CENCOSUD": 1709.8,
     "CFITRIPT-E": 14000.0,
-    "CMPC": 931.5,
-    "SOCOVE-OSA": 14.8,
+    "CMPC": 955.5,
+    "SOCOVE-OSA": 12.0,
 }
 
 INSTRUMENTOS_META = {
