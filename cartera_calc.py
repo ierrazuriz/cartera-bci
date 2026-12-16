@@ -1,6 +1,6 @@
 """
 Lógica de cálculo de cartera — generado automáticamente desde cartola BCI.
-Posiciones base: cartola 15/12/2026.
+Posiciones base: cartola 16/12/2026.
 NO editar manualmente — se sobreescribe con cada sync.
 """
 from datetime import date
@@ -8,10 +8,10 @@ from datetime import date
 # ── EL LTDA (76.677.950-6) ─────────────────────────────────────────────────────
 # (nemotécnico, nombre, cant_activo, cant_pasivo, precio_cartola)
 EL_ACCIONES = [
-    ("ABC", "Abc S.A.", 23_210_430, 0, 7.35),
-    ("AGUAS-A", "Aguas Andinas S.A.", 819_069, 0, 327.0),
-    ("CENCOSUD", "Cencosud S.A.", 86_229, 0, 1709.8),
-    ("CMPC", "Empresas Cmpc S.A.", 969_128, 0, 955.5),
+    ("ABC", "Abc S.A.", 23_210_430, 0, 7.0),
+    ("AGUAS-A", "Aguas Andinas S.A.", 819_069, 0, 324.5),
+    ("CENCOSUD", "Cencosud S.A.", 86_229, 0, 1700.0),
+    ("CMPC", "Empresas Cmpc S.A.", 969_128, 0, 937.0),
     ("SOCOVE-OSA", "Socovesa S.A.", 1_973, 0, 12.0),
 ]
 
@@ -32,21 +32,21 @@ EMF_CFI = [
 EMF_FWD = [
 ]
 
-# Cajas (saldo cartola 15/12/2026)
-CAJA_EL       = 0
-OPS_LIQUIDAR  = 147_381_709
+# Cajas (saldo cartola 16/12/2026)
+CAJA_EL       = 147_381_709
+OPS_LIQUIDAR  = 0
 CAJA_EMF      = 96_923_444
 
-# Precios base (cartola 15/12/2026)
+# Precios base (cartola 16/12/2026)
 PRECIOS_DEFAULT = {
-    "UF": 41550.02,
-    "USD": 1030.7,
-    "EUR": 1107.33,
-    "ABC": 7.35,
-    "AGUAS-A": 327.0,
-    "CENCOSUD": 1709.8,
+    "UF": 41558.04,
+    "USD": 1023.86,
+    "EUR": 1102.58,
+    "ABC": 7.0,
+    "AGUAS-A": 324.5,
+    "CENCOSUD": 1700.0,
     "CFITRIPT-E": 14000.0,
-    "CMPC": 955.5,
+    "CMPC": 937.0,
     "SOCOVE-OSA": 12.0,
 }
 
