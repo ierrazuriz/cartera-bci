@@ -1,6 +1,6 @@
 """
 Lógica de cálculo de cartera — generado automáticamente desde cartola BCI.
-Posiciones base: cartola 16/12/2026.
+Posiciones base: cartola 17/12/2026.
 NO editar manualmente — se sobreescribe con cada sync.
 """
 from datetime import date
@@ -8,10 +8,9 @@ from datetime import date
 # ── EL LTDA (76.677.950-6) ─────────────────────────────────────────────────────
 # (nemotécnico, nombre, cant_activo, cant_pasivo, precio_cartola)
 EL_ACCIONES = [
-    ("ABC", "Abc S.A.", 23_210_430, 0, 7.0),
+    ("ABC", "Abc S.A.", 23_210_430, 0, 6.82),
     ("AGUAS-A", "Aguas Andinas S.A.", 819_069, 0, 324.5),
-    ("CENCOSUD", "Cencosud S.A.", 86_229, 0, 1700.0),
-    ("CMPC", "Empresas Cmpc S.A.", 969_128, 0, 937.0),
+    ("CMPC", "Empresas Cmpc S.A.", 969_128, 0, 923.0),
     ("SOCOVE-OSA", "Socovesa S.A.", 1_973, 0, 12.0),
 ]
 
@@ -32,28 +31,26 @@ EMF_CFI = [
 EMF_FWD = [
 ]
 
-# Cajas (saldo cartola 16/12/2026)
-CAJA_EL       = 147_381_709
+# Cajas (saldo cartola 17/12/2026)
+CAJA_EL       = 0
 OPS_LIQUIDAR  = 0
 CAJA_EMF      = 96_923_444
 
-# Precios base (cartola 16/12/2026)
+# Precios base (cartola 17/12/2026)
 PRECIOS_DEFAULT = {
-    "UF": 41558.04,
-    "USD": 1023.86,
-    "EUR": 1102.58,
-    "ABC": 7.0,
+    "UF": 41566.06,
+    "USD": 1009.79,
+    "EUR": 1077.68,
+    "ABC": 6.82,
     "AGUAS-A": 324.5,
-    "CENCOSUD": 1700.0,
     "CFITRIPT-E": 14000.0,
-    "CMPC": 937.0,
+    "CMPC": 923.0,
     "SOCOVE-OSA": 12.0,
 }
 
 INSTRUMENTOS_META = {
     "ABC": {"nombre": "Abc S.A.", "tipo": "accion", "fmt": ".4f"},
     "AGUAS-A": {"nombre": "Aguas Andinas S.A.", "tipo": "accion", "fmt": ".4f"},
-    "CENCOSUD": {"nombre": "Cencosud S.A.", "tipo": "accion", "fmt": ".4f"},
     "CMPC": {"nombre": "Empresas Cmpc S.A.", "tipo": "accion", "fmt": ".4f"},
     "SOCOVE-OSA": {"nombre": "Socovesa S.A.", "tipo": "accion", "fmt": ".4f"},
     "CFITRIPT-E": {"nombre": "Cfitript-E", "tipo": "cfi", "fmt": ".4f"},
