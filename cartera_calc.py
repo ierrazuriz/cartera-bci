@@ -1,6 +1,6 @@
 """
 Lógica de cálculo de cartera — generado automáticamente desde cartola BCI.
-Posiciones base: cartola 18/12/2026.
+Posiciones base: cartola 23/12/2026.
 NO editar manualmente — se sobreescribe con cada sync.
 """
 from datetime import date
@@ -8,11 +8,11 @@ from datetime import date
 # ── EL LTDA (76.677.950-6) ─────────────────────────────────────────────────────
 # (nemotécnico, nombre, cant_activo, cant_pasivo, precio_cartola)
 EL_ACCIONES = [
-    ("ABC", "Abc S.A.", 23_210_430, 0, 6.6),
-    ("AGUAS-A", "Aguas Andinas S.A.", 819_069, 0, 320.57),
-    ("CMPC", "Empresas Cmpc S.A.", 969_128, 0, 924.0),
+    ("ABC", "Abc S.A.", 23_210_430, 0, 6.426),
+    ("AGUAS-A", "Aguas Andinas S.A.", 819_069, 0, 312.0),
+    ("CMPC", "Empresas Cmpc S.A.", 969_128, 0, 905.0),
     ("DINERO", "Dinero Garantias", 40_000_000, 0, 1.0),
-    ("SOCOVE-OSA", "Socovesa S.A.", 1_973, 0, 12.0),
+    ("SOCOVE-OSA", "Socovesa S.A.", 1_973, 0, 11.0),
 ]
 
 # (nemotécnico, nombre, cantidad, precio_compra, precio_cartola)
@@ -30,24 +30,26 @@ EMF_CFI = [
 
 # (folio, tipo C/V, usd, tc_fwd, f_inicio, f_termino)
 EMF_FWD = [
+    (1877708, "C", 500_000, 1014.37, date(2026,12,18), date(2027,1,8)),
+    (1878233, "V", 500_000, 1017.64, date(2026,12,22), date(2027,1,8)),
 ]
 
-# Cajas (saldo cartola 18/12/2026)
+# Cajas (saldo cartola 23/12/2026)
 CAJA_EL       = 0
-OPS_LIQUIDAR  = 0
+OPS_LIQUIDAR  = 747_383
 CAJA_EMF      = 96_923_444
 
-# Precios base (cartola 18/12/2026)
+# Precios base (cartola 23/12/2026)
 PRECIOS_DEFAULT = {
-    "UF": 41574.08,
-    "USD": 1012.7,
-    "EUR": 1084.96,
-    "ABC": 6.6,
-    "AGUAS-A": 320.57,
+    "UF": 41614.21,
+    "USD": 1010.87,
+    "EUR": 1081.49,
+    "ABC": 6.426,
+    "AGUAS-A": 312.0,
     "CFITRIPT-E": 14000.0,
-    "CMPC": 924.0,
+    "CMPC": 905.0,
     "DINERO": 1.0,
-    "SOCOVE-OSA": 12.0,
+    "SOCOVE-OSA": 11.0,
 }
 
 INSTRUMENTOS_META = {
